@@ -13,9 +13,6 @@ img{display:block;max-width:100%}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 <div class="mz">
-
-
-<!-- 1. Шапка (rec821570599) -->
 <style>
 .hdr{position:relative;z-index:20;background:var(--bar);color:#fff}
 .hdr .wrap{height:62px;display:flex;align-items:center;justify-content:space-between;gap:24px}
@@ -46,8 +43,6 @@ img{display:block;max-width:100%}
   <button class="burger" id="burger" aria-label="Меню" aria-expanded="false"><i></i><i></i><i></i></button>
  </div>
 </header>
-
-<!-- 2. О Виктории (rec821339418) -->
 <style>
 .intro{padding:72px 0 120px}
 .intro .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,6vw,80px);align-items:start}
@@ -78,15 +73,11 @@ img{display:block;max-width:100%}
   </div>
  </div>
 </section>
-
-<!-- 3. Широкое фото (rec821503712) -->
 <style>
 .band{height:min(100vh,860px);background:#222 center/cover no-repeat}
 @media(max-width:800px){.band{height:62vw;min-height:260px}}
 </style>
 <div class="band" role="img" aria-label="" style="background-image:url('https://mike182277-dot.github.io/misiano-site/img/band-publications.jpg')"></div>
-
-<!-- 4. Избранные публикации (rec821339420 + rec821339421) -->
 <style>
 .pubs{padding:0 0 90px}
 .pub-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(32px,5vw,72px)}
@@ -102,14 +93,30 @@ img{display:block;max-width:100%}
 <section class="pubs" id="publications">
  <div class="wrap">
   <h2 class="sec-title">Избранные публикации</h2>
-  <div class="pub-grid" id="pubGrid"></div>
+  <div class="pub-grid" id="pubGrid">
+<article class="pub"><div class="src">Marie Claire Maison, 2026</div><h3 class="t"><a href="https://mcmaison.ru/news-art/ideal-i-sluchainost-vystavka-sovershennoe-vremya-v-sankt-peterburge/" target="_blank" rel="noopener">Идеал и случайность: выставка «Совершенное время» в Санкт-Петербурге</a></h3><p class="d">Проект под кураторством Виктории Мизиано строится вокруг противопоставления безупречности и непринужденности</p></article>
+<article class="pub"><div class="src">Buro, 2026</div><h3 class="t"><a href="https://www.buro247.ru/news/culture/12-nov-2026-exhibitioon-saint-petersburg.html" target="_blank" rel="noopener">Выставка «Совершенное время</a><a href="https://umagazine.ru/culture/art/ura-leto-blits-s-viktoriey-miziano-i-valeriey-barminoy" target="_blank" rel="noopener">»</a><a href="https://www.buro247.ru/news/culture/12-nov-2026-exhibitioon-saint-petersburg.html" target="_blank" rel="noopener"> в Петербурге</a></h3><p class="d">Куратором выступила Виктория Мизиано</p></article>
+<article class="pub"><div class="src">St.Art, 2026</div><h3 class="t"><a href="https://saint-art.net/dva-dnevnika/" target="_blank" rel="noopener">«Два дневника»</a></h3><p class="d">Дебют JOY GALLERY на Cosmoscow. Куратор Виктория Мизиано</p></article>
+<article class="pub"><div class="src">U Magazine, 2026</div><h3 class="t"><a href="https://umagazine.ru/culture/art/ura-leto-blits-s-viktoriey-miziano-i-valeriey-barminoy" target="_blank" rel="noopener">«Ура, лето!»</a></h3><p class="d">Блиц с Викторией Мизиано и Валерией Барминой</p></article>
+<article class="pub"><div class="src">Seasons of Life, 2026</div><h3 class="t"><a href="https://seasons-project.ru/kartiny-o-detstve/" target="_blank" rel="noopener">Семь работ с ностальгией по детству на выставке «Больше не будет» в Ростове-на-Дону</a></h3><p class="d">Куратор <a href="https://www.instagram.com/svistoplyaska/" target="_blank" rel="noopener">Виктория Мизиано</a> отобрала работы десяти авторов, которые выведут любой интерьер на новый уровень эстетики и смысла.</p></article>
+<article class="pub"><div class="src">RTVI, 2026</div><h3 class="t"><a href="https://rtvi.com/lifestyle/leto-kotoroe-ne-povtoritsya-vystavka-bolshe-ne-budet-v-galeree-culture/" target="_blank" rel="noopener">Лето, которое не повториться</a></h3><p class="d">Выставка «Больше не будет» в галерее Culture</p></article>
+<article class="pub"><div class="src">Soroka Media, 2026</div><h3 class="t"><a href="https://sorokamedia.ru/paintings-house-artists-art" target="_blank" rel="noopener">«Не только картина»</a></h3><p class="d">Куратор <a href="https://www.instagram.com/svistoplyaska/" target="_blank" rel="noopener">Виктория Мизиано</a> отобрала работы десяти авторов, которые выведут любой интерьер на новый уровень эстетики и смысла.</p></article>
+<article class="pub"><div class="src">Snob, 2026</div><h3 class="t"><a href="https://snob.ru/art/peremennaia-oblachnost-vystavka-o-zhenskoi-izmenchivosti-i-vnutrennei-sile/" target="_blank" rel="noopener">«Переменная облачность»: выставка о женской изменчивости и внутренней силе</a></h3><p class="d">Виктория Мизиано, куратор выставки «Переменная облачность», рассказала «Снобу» о концепции проекта и ключевых произведениях экспозиции</p></article>
+<article class="pub"><div class="src">Soroka Media, 2026</div><h3 class="t"><a href="https://sorokamedia.ru/interview-adele-levitova-victoria-misiano-iskusstvo-moscow" target="_blank" rel="noopener">«Не слушай никого»</a></h3><p class="d">Арт-консультант Виктория Мизиано и художница Адель Левитова о творчестве, карьере и вере в себя</p></article>
+<article class="pub"><div class="src">Snob, 2026</div><h3 class="t"><a href="https://snob.ru/art/khudozhnitsa-iana-sokalski-o-vnutrennei-svobode-mifakh-i-tselitelnoi-sile-iskusstva/" target="_blank" rel="noopener">Интервью куратора Виктории Мизиано и художницы Яны Сокальски для «Сноба»</a></h3></article>
+<article class="pub"><div class="src">Forbes, 2026</div><h3 class="t"><a href="https://www.forbes.ru/forbeslife/555318-fil-my-o-lubvi-v-hudozestvennom-i-performans-v-cirke-afisa-s-12-po-18-fevrala?image=542298" target="_blank" rel="noopener">Афиша: Выставка «Артефакты чуда» в галерее К35</a></h3></article>
+<article class="pub"><div class="src">Коммерсанъ Weekend, 2026</div><h3 class="t"><a href="https://www.myweekend.ru/doc/8400325" target="_blank" rel="noopener">Яна Сокальски откроет музей своих мифов</a></h3><p class="d">Куратором первой персональной выставки этой мультидисциплинарной художницы выступает Виктория Мизиано</p></article>
+<article class="pub"><div class="src">U Magazine, 2025</div><h3 class="t"><a href="https://umagazine.ru/culture/affiche/kinofestivali-vystavki-i-spektakl-chem-zanyatsya-na-nedele-s-22-po-29-avgusta/" target="_blank" rel="noopener">Кинофестивали, выставки и спектакли:</a> Выставка «Две комнаты сна»</h3><p class="d">«Две комнаты сна» —единый проект Адель Левитовой в двух городах: в пространствах 1.618 GALLERY в Санкт-Петербурге и в Москве. Куратор Виктория Мизиано</p></article>
+<article class="pub"><div class="src">ART FLASH Media, 2025</div><h3 class="t"><a href="https://artflashmagazine.ru/chto-zhdat-ot-otkrytiya-almaty-museum-of-arts-rasskazyvaet-art-konsultant-i-kurator-viktoriya-miziano/" target="_blank" rel="noopener">Что ждать от открытия Almaty Museum of Arts? Рассказывает арт-консультант и куратор Виктория Мизиано</a></h3></article>
+<article class="pub"><div class="src">U Magazine, 2025</div><h3 class="t"><a href="https://umagazine.ru/culture/affiche/pablik-toki-vystavochnye-proekty-i-kontserty-chem-zanyatsya-na-nedele-s-16-po-24-maya/?lang=ru" target="_blank" rel="noopener">Паблик-токи, выставочные проекты и концерты</a>: «Новое рождение»</h3><p class="d">Совместный проект Hidden Place и Soulmate Gallery под кураторством Виктории Мизиано, объединивший семь современных художников.</p></article>
+<article class="pub"><div class="src">U Magazine, 2024</div><h3 class="t"><a href="https://umagazine.ru/culture/art-basel-paris-2024-luchshie-khudozhniki-po-mneniyu-viktorii-miziano/" target="_blank" rel="noopener">Art Basel Paris 2024: лучшие художники по мнению Виктории Мизиано</a></h3></article>
+<article class="pub"><div class="src">ART FLASH Media, 2024</div><h3 class="t"><a href="https://artflashmagazine.ru/adel-levitova-o-tsirke-v-kulture/" target="_blank" rel="noopener">Цирк в искусстве: о масках, свободе и закулисье</a></h3><p class="d">Интервью куратора Виктории Мизиано и художницы Адель Левитовой</p></article>
+<article class="pub"><div class="src">Perspectum Media, 2022</div><h3 class="t"><a href="https://perspectum.info/kapsula-pamyati/" target="_blank" rel="noopener">«Капсула памяти», цифровая выставка Вячеслава Ахунова</a></h3></article>
+<article class="pub"><div class="src">Design Mate, 2021</div><h3 class="t"><a href="https://design-mate.ru/read/victoria-miziano-interview-organizuya-vystavku-kurator-sozdayet-iskusstvo" target="_blank" rel="noopener">Виктория Мизиано: «Организуя выставку, куратор создает свое произведение искусства»</a></h3></article>
+</div>
  </div>
 </section>
-
-<!-- 5. Фото (rec2224872481) -->
 <div class="band" role="img" aria-label="" style="background-image:url('https://static.tildacdn.com/tild6531-3437-4230-a364-643831643837/noroot.png')"></div>
-
-<!-- 6. Экспертные темы (rec822380404) -->
 <style>
 .topics{padding:0 0 60px}
 .topics .sub{font-size:14px;color:var(--mute);margin:0 0 14px}
@@ -132,8 +139,6 @@ img{display:block;max-width:100%}
   </ul>
  </div>
 </section>
-
-<!-- 7. Сотрудничество (rec822375484) -->
 <style>
 .coop{padding:60px 0 120px}
 .coop ul{list-style:disc;margin:0;padding:0 0 0 18px;max-width:760px}
@@ -154,8 +159,6 @@ img{display:block;max-width:100%}
   </ul>
  </div>
 </section>
-
-<!-- 8. Галерея (rec821515083) -->
 <style>
 .gal{padding:0 0 120px}
 .track{align-items:center;--side:max(var(--pad),calc((100vw - var(--wrap))/2 + var(--pad)));display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 var(--side);scroll-padding-inline:var(--side);scrollbar-width:none}
@@ -167,11 +170,9 @@ img{display:block;max-width:100%}
 @media(max-width:800px){.gal{padding:0 0 72px}.track img{height:auto;width:86vw;max-height:none;aspect-ratio:auto}}
 </style>
 <section class="gal">
- <div class="track" id="track"></div>
+ <div class="track" id="track" tabindex="0"><img src="https://static.tildacdn.com/tild3365-3832-4866-b536-353139653264/IMG_1284.JPG" alt="" loading="eager"><img src="https://static.tildacdn.com/tild3365-3031-4134-b830-626236366135/IMG_1265.jpg" alt="" loading="eager"><img src="https://static.tildacdn.com/tild3334-6132-4438-b965-656131333465/IMG_1266.JPG" alt="" loading="eager"><img src="https://static.tildacdn.com/tild3336-3833-4639-b836-386434646338/IMG_5775.JPG" alt="" loading="lazy"><img src="https://static.tildacdn.com/tild3435-3264-4532-a435-333861336137/komarov_culture_16_.jpg" alt="" loading="lazy"><img src="https://static.tildacdn.com/tild6162-3239-4330-b138-616262313361/IMG_57801.jpg" alt="" loading="lazy"><img src="https://static.tildacdn.com/tild3337-3138-4762-b530-393138353066/064_-_R62M7496.jpg" alt="" loading="lazy"><img src="https://static.tildacdn.com/tild3031-3133-4233-b461-313930373362/komarov_culture_29_.jpg" alt="" loading="lazy"><img src="https://static.tildacdn.com/tild6538-3839-4266-b633-396563356532/IMG_5764_.jpg" alt="" loading="lazy"><img src="https://static.tildacdn.com/tild3332-3566-4765-b832-373262646561/IMG_4145.jpg" alt="" loading="lazy"><img src="https://static.tildacdn.com/tild3033-6138-4233-a166-643763333562/__2026-03-01__150447.jpg" alt="" loading="lazy"><img src="https://static.tildacdn.com/tild6263-6536-4533-b831-386631616662/IMG_48551_.jpg" alt="" loading="lazy"><img src="https://static.tildacdn.com/tild3231-3639-4832-a635-316364663635/1702___0005__.jpg" alt="" loading="lazy"><img src="https://static.tildacdn.com/tild3339-3964-4935-a163-633365343433/IMG_4855_.jpg" alt="" loading="lazy"><img src="https://static.tildacdn.com/tild6264-3264-4361-b636-353838653930/IMG_48552_.jpg" alt="" loading="lazy"><img src="https://static.tildacdn.com/tild3233-3730-4562-b635-626633336539/IMG_2923.jpg" alt="" loading="lazy"><img src="https://static.tildacdn.com/tild6132-3765-4238-b335-653633663066/1618space_19-07-17.jpg" alt="" loading="lazy"><img src="https://static.tildacdn.com/tild6636-3165-4939-b734-306165653536/IMG_5156.JPG" alt="" loading="lazy"><img src="https://static.tildacdn.com/tild3439-6262-4431-b762-363435366666/1108_2.jpg" alt="" loading="lazy"><img src="https://static.tildacdn.com/tild6165-3433-4663-b537-636563313333/IMG_0763.jpg" alt="" loading="lazy"></div>
  <div class="arrows"><button id="prev" aria-label="Назад">←</button><button id="next" aria-label="Вперёд">→</button></div>
 </section>
-
-<!-- 9. Контакты (rec821339431) — светло-серый подвал как у референса -->
 <style>
 .foot{background:var(--foot);padding:96px 0 110px}
 .foot .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:40px;align-items:end}
@@ -198,49 +199,16 @@ img{display:block;max-width:100%}
   </div>
  </div>
 </footer>
-
 <script>
 {
-// Публикации — тексты и ссылки 1:1 с текущего сайта, в том же порядке
-const pubs=[
- {t:'<a href="https://mcmaison.ru/news-art/ideal-i-sluchainost-vystavka-sovershennoe-vremya-v-sankt-peterburge/" target="_blank" rel="noopener">Идеал и случайность: выставка «Совершенное время» в Санкт-Петербурге</a>',s:'Marie Claire Maison, 2026',d:'Проект под кураторством Виктории Мизиано строится вокруг противопоставления безупречности и непринужденности'},
- {t:'<a href="https://www.buro247.ru/news/culture/12-nov-2026-exhibitioon-saint-petersburg.html" target="_blank" rel="noopener">Выставка «Совершенное время</a><a href="https://umagazine.ru/culture/art/ura-leto-blits-s-viktoriey-miziano-i-valeriey-barminoy" target="_blank" rel="noopener">»</a><a href="https://www.buro247.ru/news/culture/12-nov-2026-exhibitioon-saint-petersburg.html" target="_blank" rel="noopener"> в Петербурге</a>',s:'Buro, 2026',d:'Куратором выступила Виктория Мизиано'},
- {t:'<a href="https://saint-art.net/dva-dnevnika/" target="_blank" rel="noopener">«Два дневника»</a>',s:'St.Art, 2026',d:'Дебют JOY GALLERY на Cosmoscow. Куратор Виктория Мизиано'},
- {t:'<a href="https://umagazine.ru/culture/art/ura-leto-blits-s-viktoriey-miziano-i-valeriey-barminoy" target="_blank" rel="noopener">«Ура, лето!»</a>',s:'U Magazine, 2026',d:'Блиц с Викторией Мизиано и Валерией Барминой'},
- {t:'<a href="https://seasons-project.ru/kartiny-o-detstve/" target="_blank" rel="noopener">Семь работ с ностальгией по детству на выставке «Больше не будет» в Ростове-на-Дону</a>',s:'Seasons of Life, 2026',d:'Куратор <a href="https://www.instagram.com/svistoplyaska/" target="_blank" rel="noopener">Виктория Мизиано</a> отобрала работы десяти авторов, которые выведут любой интерьер на новый уровень эстетики и смысла.'},
- {t:'<a href="https://rtvi.com/lifestyle/leto-kotoroe-ne-povtoritsya-vystavka-bolshe-ne-budet-v-galeree-culture/" target="_blank" rel="noopener">Лето, которое не повториться</a>',s:'RTVI, 2026',d:'Выставка «Больше не будет» в галерее Culture'},
- {t:'<a href="https://sorokamedia.ru/paintings-house-artists-art" target="_blank" rel="noopener">«Не только картина»</a>',s:'Soroka Media, 2026',d:'Куратор <a href="https://www.instagram.com/svistoplyaska/" target="_blank" rel="noopener">Виктория Мизиано</a> отобрала работы десяти авторов, которые выведут любой интерьер на новый уровень эстетики и смысла.'},
- {t:'<a href="https://snob.ru/art/peremennaia-oblachnost-vystavka-o-zhenskoi-izmenchivosti-i-vnutrennei-sile/" target="_blank" rel="noopener">«Переменная облачность»: выставка о женской изменчивости и внутренней силе</a>',s:'Snob, 2026',d:'Виктория Мизиано, куратор выставки «Переменная облачность», рассказала «Снобу» о концепции проекта и ключевых произведениях экспозиции'},
- {t:'<a href="https://sorokamedia.ru/interview-adele-levitova-victoria-misiano-iskusstvo-moscow" target="_blank" rel="noopener">«Не слушай никого»</a>',s:'Soroka Media, 2026',d:'Арт-консультант Виктория Мизиано и художница Адель Левитова о творчестве, карьере и вере в себя'},
- {t:'<a href="https://snob.ru/art/khudozhnitsa-iana-sokalski-o-vnutrennei-svobode-mifakh-i-tselitelnoi-sile-iskusstva/" target="_blank" rel="noopener">Интервью куратора Виктории Мизиано и художницы Яны Сокальски для «Сноба»</a>',s:'Snob, 2026',d:''},
- {t:'<a href="https://www.forbes.ru/forbeslife/555318-fil-my-o-lubvi-v-hudozestvennom-i-performans-v-cirke-afisa-s-12-po-18-fevrala?image=542298" target="_blank" rel="noopener">Афиша: Выставка «Артефакты чуда» в галерее К35</a>',s:'Forbes, 2026',d:''},
- {t:'<a href="https://www.myweekend.ru/doc/8400325" target="_blank" rel="noopener">Яна Сокальски откроет музей своих мифов</a>',s:'Коммерсанъ Weekend, 2026',d:'Куратором первой персональной выставки этой мультидисциплинарной художницы выступает Виктория Мизиано'},
- {t:'<a href="https://umagazine.ru/culture/affiche/kinofestivali-vystavki-i-spektakl-chem-zanyatsya-na-nedele-s-22-po-29-avgusta/" target="_blank" rel="noopener">Кинофестивали, выставки и спектакли:</a> Выставка «Две комнаты сна»',s:'U Magazine, 2025',d:'«Две комнаты сна» —единый проект Адель Левитовой в двух городах: в пространствах 1.618 GALLERY в Санкт-Петербурге и в Москве. Куратор Виктория Мизиано'},
- {t:'<a href="https://artflashmagazine.ru/chto-zhdat-ot-otkrytiya-almaty-museum-of-arts-rasskazyvaet-art-konsultant-i-kurator-viktoriya-miziano/" target="_blank" rel="noopener">Что ждать от открытия Almaty Museum of Arts? Рассказывает арт-консультант и куратор Виктория Мизиано</a>',s:'ART FLASH Media, 2025',d:''},
- {t:'<a href="https://umagazine.ru/culture/affiche/pablik-toki-vystavochnye-proekty-i-kontserty-chem-zanyatsya-na-nedele-s-16-po-24-maya/?lang=ru" target="_blank" rel="noopener">Паблик-токи, выставочные проекты и концерты</a>: «Новое рождение»',s:'U Magazine, 2025',d:'Совместный проект Hidden Place и Soulmate Gallery под кураторством Виктории Мизиано, объединивший семь современных художников.'},
- {t:'<a href="https://umagazine.ru/culture/art-basel-paris-2024-luchshie-khudozhniki-po-mneniyu-viktorii-miziano/" target="_blank" rel="noopener">Art Basel Paris 2024: лучшие художники по мнению Виктории Мизиано</a>',s:'U Magazine, 2024',d:''},
- {t:'<a href="https://artflashmagazine.ru/adel-levitova-o-tsirke-v-kulture/" target="_blank" rel="noopener">Цирк в искусстве: о масках, свободе и закулисье</a>',s:'ART FLASH Media, 2024',d:'Интервью куратора Виктории Мизиано и художницы Адель Левитовой'},
- {t:'<a href="https://perspectum.info/kapsula-pamyati/" target="_blank" rel="noopener">«Капсула памяти», цифровая выставка Вячеслава Ахунова</a>',s:'Perspectum Media, 2022',d:''},
- {t:'<a href="https://design-mate.ru/read/victoria-miziano-interview-organizuya-vystavku-kurator-sozdayet-iskusstvo" target="_blank" rel="noopener">Виктория Мизиано: «Организуя выставку, куратор создает свое произведение искусства»</a>',s:'Design Mate, 2021',d:''}
-];
-document.getElementById('pubGrid').innerHTML=pubs.map(p=>`<article class="pub"><div class="src">${p.s}</div><h3 class="t">${p.t}</h3>${p.d?`<p class="d">${p.d}</p>`:''}</article>`).join('');
-
-// Галерея — 20 фото в порядке слайдера Тильды (первое — Интершарм IMG_1284, последнее — IMG_0763)
-const base='https://static.tildacdn.com/';
-const photos=['tild3365-3832-4866-b536-353139653264/IMG_1284.JPG','tild3365-3031-4134-b830-626236366135/IMG_1265.jpg','tild3334-6132-4438-b965-656131333465/IMG_1266.JPG','tild3336-3833-4639-b836-386434646338/IMG_5775.JPG','tild3435-3264-4532-a435-333861336137/komarov_culture_16_.jpg','tild6162-3239-4330-b138-616262313361/IMG_57801.jpg','tild3337-3138-4762-b530-393138353066/064_-_R62M7496.jpg','tild3031-3133-4233-b461-313930373362/komarov_culture_29_.jpg','tild6538-3839-4266-b633-396563356532/IMG_5764_.jpg','tild3332-3566-4765-b832-373262646561/IMG_4145.jpg','tild3033-6138-4233-a166-643763333562/__2026-03-01__150447.jpg','tild6263-6536-4533-b831-386631616662/IMG_48551_.jpg','tild3231-3639-4832-a635-316364663635/1702___0005__.jpg','tild3339-3964-4935-a163-633365343433/IMG_4855_.jpg','tild6264-3264-4361-b636-353838653930/IMG_48552_.jpg','tild3233-3730-4562-b635-626633336539/IMG_2923.jpg','tild6132-3765-4238-b335-653633663066/1618space_19-07-17.jpg','tild6636-3165-4939-b734-306165653536/IMG_5156.JPG','tild3439-6262-4431-b762-363435366666/1108_2.jpg','tild6165-3433-4663-b537-636563313333/IMG_0763.jpg'];
 const track=document.getElementById('track');
-track.innerHTML=photos.map((p,i)=>`<img src="${base+p}" alt="" loading="${i<3?'eager':'lazy'}">`).join('');
 const step=d=>track.scrollBy({left:d*Math.max(track.clientWidth*.7,300),behavior:'smooth'});
 document.getElementById('prev').onclick=()=>step(-1);
 document.getElementById('next').onclick=()=>step(1);
 track.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
-track.tabIndex=0;
-
-// Мобильное меню
 const nav=document.getElementById('nav'),bg=document.getElementById('burger');
 bg.onclick=()=>{const o=nav.classList.toggle('open');bg.setAttribute('aria-expanded',o)};
 nav.querySelectorAll('a').forEach(a=>a.onclick=()=>{nav.classList.remove('open');bg.setAttribute('aria-expanded',false)});
 }
 </script>
-
 </div>
