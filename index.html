@@ -165,13 +165,13 @@ img{display:block;max-width:100%}
 <!-- 8. Галерея (rec821515083) -->
 <style>
 .gal{padding:0 0 120px}
-.track{--side:max(var(--pad),calc((100vw - var(--wrap))/2 + var(--pad)));display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 var(--side);scroll-padding-inline:var(--side);scrollbar-width:none}
+.track{align-items:center;--side:max(var(--pad),calc((100vw - var(--wrap))/2 + var(--pad)));display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 var(--side);scroll-padding-inline:var(--side);scrollbar-width:none}
 .track::-webkit-scrollbar{display:none}
-.track img{flex:none;height:min(62vh,560px);width:auto;scroll-snap-align:start;background:#eee}
+.track img{flex:none;height:min(62vh,560px);width:auto;max-width:none;object-fit:cover;scroll-snap-align:start;background:#eee}
 .arrows{max-width:var(--wrap);margin:28px auto 0;padding:0 var(--pad);display:flex;justify-content:flex-end;gap:8px}
 .arrows button{width:44px;height:44px;border:0;background:none;font:300 24px/1 Inter,sans-serif;color:var(--black);cursor:pointer}
 .arrows button:hover{opacity:.55}
-@media(max-width:800px){.gal{padding:0 0 72px}.track img{height:340px}}
+@media(max-width:800px){.gal{padding:0 0 72px}.track img{height:auto;width:86vw;max-height:none;aspect-ratio:auto}}
 </style>
 <section class="gal">
  <div class="track" id="track"></div>
