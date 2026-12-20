@@ -17,7 +17,8 @@ body{margin:0;background:#fff;color:var(--ink);font:300 15px/1.7 Inter,"Helvetic
 a{color:inherit}
 img{display:block;max-width:100%}
 .wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad)}
-.sec-title{font-size:18px;font-weight:500;line-height:1.4;color:var(--head);margin:0 0 48px}
+.sec-title{font-size:13px;font-weight:400;line-height:1.2;letter-spacing:.32em;text-transform:uppercase;color:#fff;background:var(--bar);box-shadow:0 0 0 100vmax var(--bar);clip-path:inset(0 -100vmax);padding:20px 0;margin:0 0 44px}
+@media(max-width:800px){.sec-title{font-size:12px;letter-spacing:.24em;padding:16px 0;margin-bottom:28px}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
@@ -95,7 +96,7 @@ img{display:block;max-width:100%}
 
 <!-- 4. Избранные публикации (rec821339420 + rec821339421) -->
 <style>
-.pubs{padding:120px 0 90px}
+.pubs{padding:0 0 90px}
 .pub-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(32px,5vw,72px)}
 .pub{padding:26px 0 30px;border-top:1px solid var(--line)}
 .pub .src{font-size:12px;line-height:1.7;text-transform:uppercase;letter-spacing:.04em;color:var(--ink);margin-bottom:8px}
@@ -104,7 +105,7 @@ img{display:block;max-width:100%}
 .pub .t a:hover{background-size:100% 1px}
 .pub .d{font-size:13px;line-height:1.55;color:var(--mute);margin:0}
 .pub .d a{text-decoration:underline;text-underline-offset:2px}
-@media(max-width:800px){.pubs{padding:72px 0 48px}.pub-grid{grid-template-columns:1fr}.pub .t{font-size:17px}}
+@media(max-width:800px){.pubs{padding:0 0 48px}.pub-grid{grid-template-columns:1fr}.pub .t{font-size:17px}}
 </style>
 <section class="pubs" id="publications">
  <div class="wrap">
@@ -118,11 +119,11 @@ img{display:block;max-width:100%}
 
 <!-- 6. Экспертные темы (rec822380404) -->
 <style>
-.topics{padding:120px 0 60px}
-.topics .sub{font-size:13px;color:var(--mute);margin:-36px 0 48px}
+.topics{padding:0 0 60px}
+.topics .sub{font-size:13px;color:var(--mute);margin:0 0 40px}
 .topic-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(24px,4vw,56px)}
 .topic-grid li{border-top:1px solid var(--line);padding:22px 0 40px;font-size:17px;line-height:1.35;font-weight:500;color:var(--black)}
-@media(max-width:800px){.topics{padding:72px 0 32px}.topic-grid{grid-template-columns:1fr}.topic-grid li{padding:18px 0 22px}}
+@media(max-width:800px){.topics{padding:0 0 32px}.topic-grid{grid-template-columns:1fr}.topic-grid li{padding:18px 0 22px}}
 </style>
 <section class="topics" id="topics">
  <div class="wrap">
@@ -181,6 +182,7 @@ img{display:block;max-width:100%}
 .foot{background:var(--foot);padding:96px 0 110px}
 .foot .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:40px;align-items:end}
 .foot .sec-title{margin-bottom:28px}
+.foot{padding-top:0!important}
 .foot .lines{font-size:13px;line-height:2;letter-spacing:.08em;text-transform:uppercase;color:var(--black)}
 .icons{display:flex;gap:10px}
 .icons a{width:44px;height:44px;border:1px solid #cfcfcf;border-radius:50%;display:grid;place-items:center;color:var(--black);transition:background .2s,color .2s}
