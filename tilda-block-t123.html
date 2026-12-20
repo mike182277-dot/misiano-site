@@ -1,0 +1,246 @@
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;1,300;1,500&display=swap" rel="stylesheet">
+<style>
+/* Дизайн-токены по образцу modernegallery.com: белый фон, графитовый текст, тёмная шапка, светло-серый подвал */
+:root{--ink:#363636;--head:#494949;--black:#000;--mute:#7a7a7a;--line:#e3e3e3;--bar:#333;--foot:#f2f2f2;--wrap:1120px;--pad:clamp(20px,5vw,56px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:0}
+body{margin:0;background:#fff;color:var(--ink);font:300 15px/1.7 Inter,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad)}
+.sec-title{font-size:13px;font-weight:400;line-height:1.2;letter-spacing:.32em;text-transform:uppercase;color:#fff;background:var(--bar);box-shadow:0 0 0 100vmax var(--bar);clip-path:inset(0 -100vmax);padding:20px 0;margin:0 0 44px}
+@media(max-width:800px){.sec-title{font-size:12px;letter-spacing:.24em;padding:16px 0;margin-bottom:28px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+<div class="mz">
+
+
+<!-- 1. Шапка (rec821570599) -->
+<style>
+.hdr{position:relative;z-index:20;background:var(--bar);color:#fff}
+.hdr .wrap{height:62px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{text-decoration:none;display:flex;flex-direction:column;gap:3px;white-space:nowrap;line-height:1.2}
+.brand b{font-weight:400;font-size:13px;letter-spacing:.32em;text-transform:uppercase}
+.brand span{font-size:12px;color:#bdbdbd;letter-spacing:.02em}
+.nav{display:flex;gap:26px}
+.nav a{font-size:14px;line-height:16px;text-decoration:none;font-weight:400;color:#fff;opacity:.92}
+.nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:4px}
+.burger{display:none;background:none;border:0;color:#fff;width:44px;height:44px;margin-right:-10px;cursor:pointer}
+.burger i{display:block;width:22px;height:1px;background:#fff;margin:6px auto}
+@media(max-width:900px){
+ .burger{display:block}
+ .nav{position:fixed;inset:62px 0 0 0;background:var(--bar);flex-direction:column;gap:0;padding:24px var(--pad);transform:translateY(-110%);transition:transform .3s;visibility:hidden}
+ .nav.open{transform:none;visibility:visible}
+ .nav a{font-size:20px;line-height:1.3;padding:14px 0;border-bottom:1px solid #4a4a4a}
+}
+</style>
+<header class="hdr">
+ <div class="wrap">
+  <a class="brand" href="#top"><b>Виктория Мизиано</b><span>Арт-консалтинг</span></a>
+  <nav class="nav" id="nav">
+   <a href="#publications">Избранные публикации</a>
+   <a href="#topics">Экспертные темы</a>
+   <a href="#coop">Сотрудничество</a>
+   <a href="#contacts">Контакты</a>
+  </nav>
+  <button class="burger" id="burger" aria-label="Меню" aria-expanded="false"><i></i><i></i><i></i></button>
+ </div>
+</header>
+
+<!-- 2. О Виктории (rec821339418) -->
+<style>
+.intro{padding:72px 0 120px}
+.intro .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,6vw,80px);align-items:start}
+.intro figure{margin:0;position:relative}
+.intro figure img{width:100%;height:auto;background:#eee}
+.intro figcaption{position:absolute;top:18px;left:20px;font-size:15px;font-weight:500;color:rgba(255,255,255,.85)}
+.intro h1{font:inherit;color:inherit;font-weight:500;margin:0 0 10px}
+.lead{margin:0 0 10px;font-weight:500}
+.intro p{margin:0 0 10px}
+.intro .wrap>div{color:#1a1a1a;font-size:15px;line-height:1.6;font-weight:300}
+.contacts-mini{margin:0}
+.contacts-mini a{text-decoration:none}
+.blog{display:inline-block;margin-top:10px;color:inherit;text-decoration:underline;text-underline-offset:3px}
+.blog:hover{opacity:.6}
+@media(max-width:800px){.intro{padding:24px 0 72px}.intro .wrap{grid-template-columns:1fr;gap:20px}}
+</style>
+<section class="intro" id="top">
+ <div class="wrap">
+  <figure><img src="https://mike182277-dot.github.io/misiano-site/img/portrait-v2.jpg" width="1400" height="1385" alt="Виктория Мизиано"></figure>
+  <div>
+   <h1>Виктория Мизиано</h1>
+   <p class="lead">Арт-консультант, куратор, культурный обозреватель, участник международных выставочных проектов в России, Европе и Центральной Азии.</p>
+   <p>Выпускница философского факультета МГУ им.М.В.Ломоносова (кафедра эстетики, специальность арт-бизнес и отделение связей с общественностью в коммерческих структурах).</p>
+   <p>В рамках своей профессиональной деятельности сотрудничает с галереями, музеями, ярмарками современного искусства, независимыми художниками, арт-платформами и медиа. В разное время проектно и/или на постоянной основе работала с Cosmoscow, Blazar, ВКонтакте, Мультимедиа Арт Музеем, Cube.Moscow, Британской высшей школой дизайна, галереями Тираж 1/1, ART&amp;BRUT, Generative Gallery, Joy Gallery, Culture Gallery, компанией цифровых технологий для искусства 4ARTechnologies AG (Швейцария), Art Dubai, галереей Window Project (Грузия), Музеем Almaty Museum of Arts (Казахстан).</p>
+   <p>Родилась в 1986 году. Живет и работает в Москве.</p>
+   <div class="contacts-mini">victoria@misiano.ru<br>Telegram @misiano</div>
+   <a class="blog" href="https://www.instagram.com/svistoplyaska?igsh=MW56MDhzNXhkb3BmZA==" target="_blank" rel="noopener">Блог →</a>
+  </div>
+ </div>
+</section>
+
+<!-- 3. Широкое фото (rec821503712) -->
+<style>
+.band{height:min(100vh,860px);background:#222 center/cover no-repeat}
+@media(max-width:800px){.band{height:62vw;min-height:260px}}
+</style>
+<div class="band" role="img" aria-label="" style="background-image:url('https://mike182277-dot.github.io/misiano-site/img/band-publications.jpg')"></div>
+
+<!-- 4. Избранные публикации (rec821339420 + rec821339421) -->
+<style>
+.pubs{padding:0 0 90px}
+.pub-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(32px,5vw,72px)}
+.pub{padding:26px 0 30px;border-top:1px solid var(--line)}
+.pub .src{font-size:12px;line-height:1.7;text-transform:uppercase;letter-spacing:.04em;color:var(--ink);margin-bottom:8px}
+.pub .t{font-size:18px;line-height:1.3;font-weight:500;font-style:italic;color:var(--black);margin:0 0 8px}
+.pub .t a{text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .3s}
+.pub .t a:hover{background-size:100% 1px}
+.pub .d{font-size:13px;line-height:1.55;color:var(--mute);margin:0}
+.pub .d a{text-decoration:underline;text-underline-offset:2px}
+@media(max-width:800px){.pubs{padding:0 0 48px}.pub-grid{grid-template-columns:1fr}.pub .t{font-size:17px}}
+</style>
+<section class="pubs" id="publications">
+ <div class="wrap">
+  <h2 class="sec-title">Избранные публикации</h2>
+  <div class="pub-grid" id="pubGrid"></div>
+ </div>
+</section>
+
+<!-- 5. Фото (rec2224872481) -->
+<div class="band" role="img" aria-label="" style="background-image:url('https://static.tildacdn.com/tild6531-3437-4230-a364-643831643837/noroot.png')"></div>
+
+<!-- 6. Экспертные темы (rec822380404) -->
+<style>
+.topics{padding:0 0 60px}
+.topics .sub{font-size:14px;color:var(--mute);margin:0 0 14px}
+.topic-grid{list-style:disc;margin:0;padding:0 0 0 18px;max-width:760px}
+.topic-grid li{font-size:14px;line-height:1.6;font-weight:300;color:var(--mute);padding:3px 0}
+.topic-grid li::marker{color:var(--mute)}
+@media(max-width:800px){.topics{padding:0 0 32px}}
+</style>
+<section class="topics" id="topics">
+ <div class="wrap">
+  <h2 class="sec-title">Экспертные темы</h2>
+  <p class="sub">Сферы интересов как темы для выступлений и дискуссий</p>
+  <ul class="topic-grid">
+   <li>Искусство в интерьере: для дизайнеров и широкой аудитории. Не только картина</li>
+   <li>Как развиваться художнику: актуальные карьерные траектории</li>
+   <li>Галерейное дело, новые форматы и коллаборации</li>
+   <li>Искусство как пиар-повод для бизнеса</li>
+   <li>Тренды арт-бизнеса</li>
+   <li>Искусство как часть мультидисциплинарного подхода к благополучию: саморазвитие, эстетика и персональный стиль с точки зрения современной культуры</li>
+  </ul>
+ </div>
+</section>
+
+<!-- 7. Сотрудничество (rec822375484) -->
+<style>
+.coop{padding:60px 0 120px}
+.coop ul{list-style:disc;margin:0;padding:0 0 0 18px;max-width:760px}
+.coop li{font-size:14px;line-height:1.6;font-weight:300;color:var(--mute);padding:4px 0}
+.coop li::marker{color:var(--mute)}
+@media(max-width:800px){.coop{padding:40px 0 72px}}
+</style>
+<section class="coop" id="coop">
+ <div class="wrap">
+  <h2 class="sec-title">Сотрудничество</h2>
+  <ul>
+   <li>Кураторство и/или менеджмент выставочных проектов: от замысла и сценографии экспозиции до юридического и пиар сопровождения процессов и задач. Сбор элементов проекта и подбор команд для его воплощения.</li>
+   <li>Публичные выступления на профильных и бизнес-мероприятиях (отрасли: банкинг, девелопмент, инвестиции, дизайн, fashion и т.д.) + лекции и участие в подкастах</li>
+   <li>Формирование частных и корпоративных коллекций искусства, подбор произведений в интерьер</li>
+   <li>Частные консультации для коллекционеров (в т.ч. начинающих)</li>
+   <li>Консультации художников по карьерной стратегии</li>
+   <li>Консультации для коммерческих организаций по работе с современным искусством, иплементации художественных проектов, их использования в качестве пиар-поводов внутри собственных маркетинговых стратегий, коллаборационных проектов с художниками и корпоративного меценатства</li>
+  </ul>
+ </div>
+</section>
+
+<!-- 8. Галерея (rec821515083) -->
+<style>
+.gal{padding:0 0 120px}
+.track{align-items:center;--side:max(var(--pad),calc((100vw - var(--wrap))/2 + var(--pad)));display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 var(--side);scroll-padding-inline:var(--side);scrollbar-width:none}
+.track::-webkit-scrollbar{display:none}
+.track img{flex:none;height:min(62vh,560px);width:auto;max-width:none;object-fit:cover;scroll-snap-align:start;background:#eee}
+.arrows{max-width:var(--wrap);margin:28px auto 0;padding:0 var(--pad);display:flex;justify-content:flex-end;gap:8px}
+.arrows button{width:44px;height:44px;border:0;background:none;font:300 24px/1 Inter,sans-serif;color:var(--black);cursor:pointer}
+.arrows button:hover{opacity:.55}
+@media(max-width:800px){.gal{padding:0 0 72px}.track img{height:auto;width:86vw;max-height:none;aspect-ratio:auto}}
+</style>
+<section class="gal">
+ <div class="track" id="track"></div>
+ <div class="arrows"><button id="prev" aria-label="Назад">←</button><button id="next" aria-label="Вперёд">→</button></div>
+</section>
+
+<!-- 9. Контакты (rec821339431) — светло-серый подвал как у референса -->
+<style>
+.foot{background:var(--foot);padding:96px 0 110px}
+.foot .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:40px;align-items:end}
+.foot .sec-title{margin-bottom:28px}
+.foot{padding-top:0!important}
+.foot .lines{font-size:13px;line-height:2;letter-spacing:.08em;text-transform:uppercase;color:var(--black)}
+.icons{display:flex;gap:10px}
+.icons a{width:44px;height:44px;border:1px solid #cfcfcf;border-radius:50%;display:grid;place-items:center;color:var(--black);transition:background .2s,color .2s}
+.icons a:hover{background:var(--black);color:#fff;border-color:var(--black)}
+.icons svg{width:18px;height:18px;fill:currentColor}
+@media(max-width:700px){.foot{padding:64px 0 72px}.foot .wrap{grid-template-columns:1fr}}
+</style>
+<footer class="foot" id="contacts">
+ <div class="wrap">
+  <div>
+   <h2 class="sec-title">Контакты</h2>
+   <div class="lines">Виктория Мизиано<br>victoria@misiano.ru<br><a href="https://t.me/Misiano" target="_blank" rel="noopener" style="text-decoration:none">Telegram @misiano</a></div>
+  </div>
+  <div class="icons">
+   <a href="https://t.me/Misiano" target="_blank" rel="noopener" aria-label="Telegram"><svg viewBox="0 0 24 24"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13.1l-4.8-1.5c-1-.3-1.1-1 .2-1.5L20.5 2.9c.9-.3 1.7.2 1.4 1.4Z"/></svg></a>
+   <a href="https://wa.me/79153658882" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s1 2.6 1.1 2.7c.1.2 1.9 2.9 4.6 4 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.2-.1Z"/></svg></a>
+   <a href="mailto:victoriya.miziano@gmail.com" aria-label="Почта"><svg viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm1 2.4V17h16V7.4l-8 5.6-8-5.6ZM5.2 7 12 11.8 18.8 7H5.2Z"/></svg></a>
+   <a href="https://www.instagram.com/svistoplyaska?igsh=MW56MDhzNXhkb3BmZA==" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 7.3a4.7 4.7 0 1 0 0 9.4 4.7 4.7 0 0 0 0-9.4Zm0 7.7a3 3 0 1 1 0-6 3 3 0 0 1 0 6Zm6-7.9a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0ZM21.9 8c-.1-1.6-.4-3-1.6-4.2C19.1 2.5 17.6 2.2 16 2.1H8c-1.6.1-3 .4-4.2 1.6C2.5 4.9 2.2 6.4 2.1 8v8c.1 1.6.4 3 1.6 4.2 1.2 1.2 2.6 1.5 4.2 1.6h8c1.6-.1 3-.4 4.2-1.6 1.2-1.2 1.5-2.6 1.6-4.2V8Zm-2.1 10.2a3 3 0 0 1-1.7 1.7c-1.2.5-4 .4-5.1.4s-4 .1-5.1-.4a3 3 0 0 1-1.7-1.7c-.5-1.2-.4-4-.4-5.2s-.1-4 .4-5.1a3 3 0 0 1 1.7-1.7c1.2-.5 4-.4 5.1-.4s4-.1 5.1.4a3 3 0 0 1 1.7 1.7c.5 1.2.4 4 .4 5.1s.1 4-.4 5.2Z"/></svg></a>
+  </div>
+ </div>
+</footer>
+
+<script>
+{
+// Публикации — тексты и ссылки 1:1 с текущего сайта, в том же порядке
+const pubs=[
+ {t:'<a href="https://mcmaison.ru/news-art/ideal-i-sluchainost-vystavka-sovershennoe-vremya-v-sankt-peterburge/" target="_blank" rel="noopener">Идеал и случайность: выставка «Совершенное время» в Санкт-Петербурге</a>',s:'Marie Claire Maison, 2026',d:'Проект под кураторством Виктории Мизиано строится вокруг противопоставления безупречности и непринужденности'},
+ {t:'<a href="https://www.buro247.ru/news/culture/12-nov-2026-exhibitioon-saint-petersburg.html" target="_blank" rel="noopener">Выставка «Совершенное время</a><a href="https://umagazine.ru/culture/art/ura-leto-blits-s-viktoriey-miziano-i-valeriey-barminoy" target="_blank" rel="noopener">»</a><a href="https://www.buro247.ru/news/culture/12-nov-2026-exhibitioon-saint-petersburg.html" target="_blank" rel="noopener"> в Петербурге</a>',s:'Buro, 2026',d:'Куратором выступила Виктория Мизиано'},
+ {t:'<a href="https://saint-art.net/dva-dnevnika/" target="_blank" rel="noopener">«Два дневника»</a>',s:'St.Art, 2026',d:'Дебют JOY GALLERY на Cosmoscow. Куратор Виктория Мизиано'},
+ {t:'<a href="https://umagazine.ru/culture/art/ura-leto-blits-s-viktoriey-miziano-i-valeriey-barminoy" target="_blank" rel="noopener">«Ура, лето!»</a>',s:'U Magazine, 2026',d:'Блиц с Викторией Мизиано и Валерией Барминой'},
+ {t:'<a href="https://seasons-project.ru/kartiny-o-detstve/" target="_blank" rel="noopener">Семь работ с ностальгией по детству на выставке «Больше не будет» в Ростове-на-Дону</a>',s:'Seasons of Life, 2026',d:'Куратор <a href="https://www.instagram.com/svistoplyaska/" target="_blank" rel="noopener">Виктория Мизиано</a> отобрала работы десяти авторов, которые выведут любой интерьер на новый уровень эстетики и смысла.'},
+ {t:'<a href="https://rtvi.com/lifestyle/leto-kotoroe-ne-povtoritsya-vystavka-bolshe-ne-budet-v-galeree-culture/" target="_blank" rel="noopener">Лето, которое не повториться</a>',s:'RTVI, 2026',d:'Выставка «Больше не будет» в галерее Culture'},
+ {t:'<a href="https://sorokamedia.ru/paintings-house-artists-art" target="_blank" rel="noopener">«Не только картина»</a>',s:'Soroka Media, 2026',d:'Куратор <a href="https://www.instagram.com/svistoplyaska/" target="_blank" rel="noopener">Виктория Мизиано</a> отобрала работы десяти авторов, которые выведут любой интерьер на новый уровень эстетики и смысла.'},
+ {t:'<a href="https://snob.ru/art/peremennaia-oblachnost-vystavka-o-zhenskoi-izmenchivosti-i-vnutrennei-sile/" target="_blank" rel="noopener">«Переменная облачность»: выставка о женской изменчивости и внутренней силе</a>',s:'Snob, 2026',d:'Виктория Мизиано, куратор выставки «Переменная облачность», рассказала «Снобу» о концепции проекта и ключевых произведениях экспозиции'},
+ {t:'<a href="https://sorokamedia.ru/interview-adele-levitova-victoria-misiano-iskusstvo-moscow" target="_blank" rel="noopener">«Не слушай никого»</a>',s:'Soroka Media, 2026',d:'Арт-консультант Виктория Мизиано и художница Адель Левитова о творчестве, карьере и вере в себя'},
+ {t:'<a href="https://snob.ru/art/khudozhnitsa-iana-sokalski-o-vnutrennei-svobode-mifakh-i-tselitelnoi-sile-iskusstva/" target="_blank" rel="noopener">Интервью куратора Виктории Мизиано и художницы Яны Сокальски для «Сноба»</a>',s:'Snob, 2026',d:''},
+ {t:'<a href="https://www.forbes.ru/forbeslife/555318-fil-my-o-lubvi-v-hudozestvennom-i-performans-v-cirke-afisa-s-12-po-18-fevrala?image=542298" target="_blank" rel="noopener">Афиша: Выставка «Артефакты чуда» в галерее К35</a>',s:'Forbes, 2026',d:''},
+ {t:'<a href="https://www.myweekend.ru/doc/8400325" target="_blank" rel="noopener">Яна Сокальски откроет музей своих мифов</a>',s:'Коммерсанъ Weekend, 2026',d:'Куратором первой персональной выставки этой мультидисциплинарной художницы выступает Виктория Мизиано'},
+ {t:'<a href="https://umagazine.ru/culture/affiche/kinofestivali-vystavki-i-spektakl-chem-zanyatsya-na-nedele-s-22-po-29-avgusta/" target="_blank" rel="noopener">Кинофестивали, выставки и спектакли:</a> Выставка «Две комнаты сна»',s:'U Magazine, 2025',d:'«Две комнаты сна» —единый проект Адель Левитовой в двух городах: в пространствах 1.618 GALLERY в Санкт-Петербурге и в Москве. Куратор Виктория Мизиано'},
+ {t:'<a href="https://artflashmagazine.ru/chto-zhdat-ot-otkrytiya-almaty-museum-of-arts-rasskazyvaet-art-konsultant-i-kurator-viktoriya-miziano/" target="_blank" rel="noopener">Что ждать от открытия Almaty Museum of Arts? Рассказывает арт-консультант и куратор Виктория Мизиано</a>',s:'ART FLASH Media, 2025',d:''},
+ {t:'<a href="https://umagazine.ru/culture/affiche/pablik-toki-vystavochnye-proekty-i-kontserty-chem-zanyatsya-na-nedele-s-16-po-24-maya/?lang=ru" target="_blank" rel="noopener">Паблик-токи, выставочные проекты и концерты</a>: «Новое рождение»',s:'U Magazine, 2025',d:'Совместный проект Hidden Place и Soulmate Gallery под кураторством Виктории Мизиано, объединивший семь современных художников.'},
+ {t:'<a href="https://umagazine.ru/culture/art-basel-paris-2024-luchshie-khudozhniki-po-mneniyu-viktorii-miziano/" target="_blank" rel="noopener">Art Basel Paris 2024: лучшие художники по мнению Виктории Мизиано</a>',s:'U Magazine, 2024',d:''},
+ {t:'<a href="https://artflashmagazine.ru/adel-levitova-o-tsirke-v-kulture/" target="_blank" rel="noopener">Цирк в искусстве: о масках, свободе и закулисье</a>',s:'ART FLASH Media, 2024',d:'Интервью куратора Виктории Мизиано и художницы Адель Левитовой'},
+ {t:'<a href="https://perspectum.info/kapsula-pamyati/" target="_blank" rel="noopener">«Капсула памяти», цифровая выставка Вячеслава Ахунова</a>',s:'Perspectum Media, 2022',d:''},
+ {t:'<a href="https://design-mate.ru/read/victoria-miziano-interview-organizuya-vystavku-kurator-sozdayet-iskusstvo" target="_blank" rel="noopener">Виктория Мизиано: «Организуя выставку, куратор создает свое произведение искусства»</a>',s:'Design Mate, 2021',d:''}
+];
+document.getElementById('pubGrid').innerHTML=pubs.map(p=>`<article class="pub"><div class="src">${p.s}</div><h3 class="t">${p.t}</h3>${p.d?`<p class="d">${p.d}</p>`:''}</article>`).join('');
+
+// Галерея — 20 фото в порядке слайдера Тильды (первое — Интершарм IMG_1284, последнее — IMG_0763)
+const base='https://static.tildacdn.com/';
+const photos=['tild3365-3832-4866-b536-353139653264/IMG_1284.JPG','tild3365-3031-4134-b830-626236366135/IMG_1265.jpg','tild3334-6132-4438-b965-656131333465/IMG_1266.JPG','tild3336-3833-4639-b836-386434646338/IMG_5775.JPG','tild3435-3264-4532-a435-333861336137/komarov_culture_16_.jpg','tild6162-3239-4330-b138-616262313361/IMG_57801.jpg','tild3337-3138-4762-b530-393138353066/064_-_R62M7496.jpg','tild3031-3133-4233-b461-313930373362/komarov_culture_29_.jpg','tild6538-3839-4266-b633-396563356532/IMG_5764_.jpg','tild3332-3566-4765-b832-373262646561/IMG_4145.jpg','tild3033-6138-4233-a166-643763333562/__2026-03-01__150447.jpg','tild6263-6536-4533-b831-386631616662/IMG_48551_.jpg','tild3231-3639-4832-a635-316364663635/1702___0005__.jpg','tild3339-3964-4935-a163-633365343433/IMG_4855_.jpg','tild6264-3264-4361-b636-353838653930/IMG_48552_.jpg','tild3233-3730-4562-b635-626633336539/IMG_2923.jpg','tild6132-3765-4238-b335-653633663066/1618space_19-07-17.jpg','tild6636-3165-4939-b734-306165653536/IMG_5156.JPG','tild3439-6262-4431-b762-363435366666/1108_2.jpg','tild6165-3433-4663-b537-636563313333/IMG_0763.jpg'];
+const track=document.getElementById('track');
+track.innerHTML=photos.map((p,i)=>`<img src="${base+p}" alt="" loading="${i<3?'eager':'lazy'}">`).join('');
+const step=d=>track.scrollBy({left:d*Math.max(track.clientWidth*.7,300),behavior:'smooth'});
+document.getElementById('prev').onclick=()=>step(-1);
+document.getElementById('next').onclick=()=>step(1);
+track.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+track.tabIndex=0;
+
+// Мобильное меню
+const nav=document.getElementById('nav'),bg=document.getElementById('burger');
+bg.onclick=()=>{const o=nav.classList.toggle('open');bg.setAttribute('aria-expanded',o)};
+nav.querySelectorAll('a').forEach(a=>a.onclick=()=>{nav.classList.remove('open');bg.setAttribute('aria-expanded',false)});
+}
+</script>
+
+</div>
