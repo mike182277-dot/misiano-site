@@ -144,9 +144,10 @@ img{display:block;max-width:100%}
 <!-- 7. Сотрудничество (rec822375484) -->
 <style>
 .coop{padding:60px 0 120px}
-.coop ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(32px,5vw,72px)}
-.coop li{border-top:1px solid var(--line);padding:22px 0 34px;font-size:15px;line-height:1.65}
-@media(max-width:800px){.coop{padding:40px 0 72px}.coop ul{grid-template-columns:1fr}.coop li{padding:18px 0 24px}}
+.coop ul{list-style:disc;margin:0;padding:0 0 0 18px;max-width:760px}
+.coop li{font-size:14px;line-height:1.6;font-weight:300;color:var(--mute);padding:4px 0}
+.coop li::marker{color:var(--mute)}
+@media(max-width:800px){.coop{padding:40px 0 72px}}
 </style>
 <section class="coop" id="coop">
  <div class="wrap">
